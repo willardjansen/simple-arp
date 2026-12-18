@@ -4,6 +4,16 @@ draw on a 12-row grid or type as a sequence of chord degrees.
 Built for writing trance-style arps, where the useful figures are groups of three against
 4/4 and you want to type them rather than click them.
 
+## What's new in 1.0.4
+
+A packaging fix for macOS. The arp itself is unchanged, so on Windows there is no need to
+update.
+
+- **The macOS plugins now have valid code signatures.** In earlier downloads the VST3's
+  signature didn't match its contents and the CLAP bundle wasn't signed as a whole, which
+  a strict host could reject. The signatures are ad hoc, not from a Developer ID, so you
+  still need to clear the quarantine flag once (see Installing below).
+
 ## What's new in 1.0.3
 
 - **The CLAP window keeps its size when you move it to another monitor.** In Bitwig on
